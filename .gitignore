@@ -8,6 +8,7 @@ movie_payload.tar
 movie_payload_pngquant.tar.gz
 shimbin
 wax/mounted_payloads/updates
+wax/mounted_payloads/chat-cache
 wax/test.sh
 wax/test2.sh
 wax/test3.sh
